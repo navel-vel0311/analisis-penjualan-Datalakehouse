@@ -1,0 +1,7 @@
+id_produk,nama_produk,kategori,nama_pemasok,total_unit,total_penjualan
+PRD001,Beras 5 kg,Sembako,CV Pangan Utama,3,225000
+PRD002,Gula 1 kg,Sembako,CV Pangan Utama,3,54000
+PRD003,Minyak Goreng 1 L,Sembako,PT Distribusi Sejahtera,1,20000
+PRD004,Sabun Mandi,Perawatan,CV Bersih Sentosa,4,24000
+PRD005,Sampo 170 ml,Perawatan,CV Bersih Sentosa,2,44000
+PRD006,Pasta Gigi,Perawatan,CV Bersih Sentosa,2,30000

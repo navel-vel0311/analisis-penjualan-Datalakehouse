@@ -1,0 +1,7 @@
+id_produk,nama_produk,kategori,harga,id_pemasok
+PRD001,Beras 5 kg,Sembako,75000,SUP01
+PRD002,Gula 1 kg,Sembako,18000,SUP01
+PRD003,Minyak Goreng 1 L,Sembako,20000,SUP02
+PRD004,Sabun Mandi,Perawatan,6000,SUP03
+PRD005,Sampo 170 ml,Perawatan,22000,SUP03
+PRD006,Pasta Gigi,Perawatan,15000,SUP03

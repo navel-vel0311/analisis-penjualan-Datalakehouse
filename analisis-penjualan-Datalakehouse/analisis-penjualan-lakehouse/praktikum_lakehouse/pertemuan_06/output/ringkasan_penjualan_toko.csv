@@ -1,0 +1,4 @@
+id_toko,nama_toko,jumlah_transaksi,total_unit,total_penjualan
+TK001,Toko Janti,3,7,248000
+TK002,Toko Demangan,2,5,44000
+TK003,Toko Bantul,3,4,117000
