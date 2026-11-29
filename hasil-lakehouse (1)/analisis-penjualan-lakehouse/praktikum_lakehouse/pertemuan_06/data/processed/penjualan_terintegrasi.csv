@@ -1,0 +1,9 @@
+id_transaksi,tanggal,id_toko,id_produk,nama_produk,kategori,id_pemasok,nama_pemasok,jumlah,harga_satuan,total_nilai,status_produk
+TRX001,2026-09-20,TK001,PRD001,Beras 5 kg,Sembako,SUP01,CV Pangan Utama,2,75000,150000,ditemukan
+TRX002,2026-09-20,TK001,PRD002,Gula 1 kg,Sembako,SUP01,CV Pangan Utama,3,18000,54000,ditemukan
+TRX003,2026-09-20,TK002,PRD003,Minyak Goreng 1 L,Sembako,SUP02,PT Distribusi Sejahtera,1,20000,20000,ditemukan
+TRX004,2026-09-21,TK002,PRD004,Sabun Mandi,Perawatan,SUP03,CV Bersih Sentosa,4,6000,24000,ditemukan
+TRX005,2026-09-21,TK001,PRD005,Sampo 170 ml,Perawatan,SUP03,CV Bersih Sentosa,2,22000,44000,ditemukan
+TRX006,2026-09-21,TK003,PRD001,Beras 5 kg,Sembako,SUP01,CV Pangan Utama,1,75000,75000,ditemukan
+TRX007,2026-09-22,TK003,PRD006,Pasta Gigi,Perawatan,SUP03,CV Bersih Sentosa,2,15000,30000,ditemukan
+TRX008,2026-09-22,TK003,PRD009,,,,,1,12000,12000,tidak ditemukan

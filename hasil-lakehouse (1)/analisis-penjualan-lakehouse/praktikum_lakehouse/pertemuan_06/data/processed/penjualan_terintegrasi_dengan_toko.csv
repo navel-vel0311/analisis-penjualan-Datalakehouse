@@ -1,0 +1,9 @@
+id_transaksi,id_toko,nama_toko,kota,id_produk,jumlah,total_nilai
+TRX001,TK001,Toko Janti,Yogyakarta,PRD001,2,150000
+TRX002,TK001,Toko Janti,Yogyakarta,PRD002,3,54000
+TRX003,TK002,Toko Demangan,Sleman,PRD003,1,20000
+TRX004,TK002,Toko Demangan,Sleman,PRD004,4,24000
+TRX005,TK001,Toko Janti,Yogyakarta,PRD005,2,44000
+TRX006,TK003,Toko Bantul,Bantul,PRD001,1,75000
+TRX007,TK003,Toko Bantul,Bantul,PRD006,2,30000
+TRX008,TK003,Toko Bantul,Bantul,PRD009,1,12000
